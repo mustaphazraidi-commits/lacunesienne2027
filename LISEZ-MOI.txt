@@ -1,0 +1,7 @@
+SITE LA CUNESIENNE 2027
+
+Ouvrir index.html dans un navigateur.
+Pour mettre en ligne, transferer tous les fichiers de ce dossier vers un hebergement statique, par exemple GitHub Pages.
+Le bouton partenariat ouvre un email pour demander le dossier. Remplacer ce bouton par le lien public du PDF une fois sa diffusion validee.
+Valider les coordonnees avant publication.
+Le site utilise directement le logo original et de vraies photos, sans retouches des visages.
